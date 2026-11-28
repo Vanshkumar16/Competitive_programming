@@ -258,7 +258,8 @@ upgraded automatically on the next run.
 - `399953196` — see solutions/codeforces
 - `399954194` — see solutions/codeforces
 - `399955273` — see solutions/codeforces
-- `400011092` — 2292A - Picnic for Two
-- `400020612` — 2292B - Grapefruit Juice
-- `400032260` — 2292C - Finding Shapes in the Clouds
-- `400042331` — 2292D - Unexpected Precipitation
+- `400011092` — see solutions/codeforces
+- `400020612` — see solutions/codeforces
+- `400032260` — see solutions/codeforces
+- `400042331` — see solutions/codeforces
+- `400242232` — 2285A - Composite Permutation
