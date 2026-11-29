@@ -262,4 +262,6 @@ upgraded automatically on the next run.
 - `400020612` — see solutions/codeforces
 - `400032260` — see solutions/codeforces
 - `400042331` — see solutions/codeforces
-- `400242232` — 2285A - Composite Permutation
+- `400242232` — see solutions/codeforces
+- `400270922` — 1362A - Johnny and Ancient Computer
+- `400271547` — 776B - Sherlock and his girlfriend
