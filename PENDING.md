@@ -263,5 +263,7 @@ upgraded automatically on the next run.
 - `400032260` — see solutions/codeforces
 - `400042331` — see solutions/codeforces
 - `400242232` — see solutions/codeforces
-- `400270922` — 1362A - Johnny and Ancient Computer
-- `400271547` — 776B - Sherlock and his girlfriend
+- `400270922` — see solutions/codeforces
+- `400271547` — see solutions/codeforces
+- `400364823` — 1438B - Valerii Against Everyone
+- `400374129` — 1966B - Rectangle Filling
