@@ -265,5 +265,6 @@ upgraded automatically on the next run.
 - `400242232` — see solutions/codeforces
 - `400270922` — see solutions/codeforces
 - `400271547` — see solutions/codeforces
-- `400364823` — 1438B - Valerii Against Everyone
-- `400374129` — 1966B - Rectangle Filling
+- `400364823` — see solutions/codeforces
+- `400374129` — see solutions/codeforces
+- `400565240` — 230B - T-primes
