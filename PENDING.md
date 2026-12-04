@@ -267,4 +267,7 @@ upgraded automatically on the next run.
 - `400271547` — see solutions/codeforces
 - `400364823` — see solutions/codeforces
 - `400374129` — see solutions/codeforces
-- `400565240` — 230B - T-primes
+- `400565240` — see solutions/codeforces
+- `400763119` — 1474B - Different Divisors
+- `400790945` — 1744C - Traffic Light
+- `400814598` — 271B - Prime Matrix
