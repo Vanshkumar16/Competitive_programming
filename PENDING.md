@@ -271,4 +271,5 @@ upgraded automatically on the next run.
 - `400763119` — see solutions/codeforces
 - `400790945` — see solutions/codeforces
 - `400814598` — see solutions/codeforces
-- `400937363` — 1360D - Buying Shovels
+- `400937363` — see solutions/codeforces
+- `401095110` — 1444A - Division
