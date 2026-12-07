@@ -272,4 +272,7 @@ upgraded automatically on the next run.
 - `400790945` — see solutions/codeforces
 - `400814598` — see solutions/codeforces
 - `400937363` — see solutions/codeforces
-- `401095110` — 1444A - Division
+- `401095110` — see solutions/codeforces
+- `401157774` — 1704B - Luke is a Foodie
+- `401161820` — 2294A - Domino String
+- `401199167` — 1917B - Erase First or Second Letter
