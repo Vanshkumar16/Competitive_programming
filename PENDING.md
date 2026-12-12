@@ -278,4 +278,6 @@ upgraded automatically on the next run.
 - `401199167` — see solutions/codeforces
 - `401339386` — see solutions/codeforces
 - `401593555` — see solutions/codeforces
-- `401787504` — 2295A - Keys and Lockers
+- `401787504` — see solutions/codeforces
+- `401852101` — 2295B - Banana Boxes
+- `401916690` — 1891B - Deja Vu
