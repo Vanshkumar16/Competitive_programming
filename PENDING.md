@@ -277,4 +277,5 @@ upgraded automatically on the next run.
 - `401161820` — see solutions/codeforces
 - `401199167` — see solutions/codeforces
 - `401339386` — see solutions/codeforces
-- `401593555` — 1904B - Collecting Game
+- `401593555` — see solutions/codeforces
+- `401787504` — 2295A - Keys and Lockers
