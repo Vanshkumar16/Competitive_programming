@@ -279,5 +279,6 @@ upgraded automatically on the next run.
 - `401339386` — see solutions/codeforces
 - `401593555` — see solutions/codeforces
 - `401787504` — see solutions/codeforces
-- `401852101` — 2295B - Banana Boxes
-- `401916690` — 1891B - Deja Vu
+- `401852101` — see solutions/codeforces
+- `401916690` — see solutions/codeforces
+- `401948348` — 1832B - Maximum Sum
