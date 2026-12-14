@@ -282,4 +282,10 @@ upgraded automatically on the next run.
 - `401852101` — see solutions/codeforces
 - `401916690` — see solutions/codeforces
 - `401948348` — see solutions/codeforces
-- `402040537` — 1899B - 250 Thousand Tons of TNT
+- `402040537` — see solutions/codeforces
+- `402092554` — 1899C - Yarik and Array
+- `402095592` — 1850E - Cardboard for Pictures
+- `402122826` — 2293A - Sticky Key
+- `402135288` — 2293B - Divisibility and XOR
+- `402156643` — 2293C - Suitable Pairs
+- `402203551` — 1827A - Counting Orders
