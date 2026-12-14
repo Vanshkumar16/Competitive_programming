@@ -281,4 +281,5 @@ upgraded automatically on the next run.
 - `401787504` — see solutions/codeforces
 - `401852101` — see solutions/codeforces
 - `401916690` — see solutions/codeforces
-- `401948348` — 1832B - Maximum Sum
+- `401948348` — see solutions/codeforces
+- `402040537` — 1899B - 250 Thousand Tons of TNT
