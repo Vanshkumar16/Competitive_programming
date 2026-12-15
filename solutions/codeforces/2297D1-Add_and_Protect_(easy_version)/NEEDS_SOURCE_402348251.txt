@@ -1,0 +1,4 @@
+# Solved 2297D1 - Add and Protect (easy version) (submission 402348251)
+# No local source found at sync time. Save your solution
+# into CF_LOCAL_SOLUTIONS_DIR and the next run will
+# replace this file automatically.

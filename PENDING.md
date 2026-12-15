@@ -283,9 +283,13 @@ upgraded automatically on the next run.
 - `401916690` — see solutions/codeforces
 - `401948348` — see solutions/codeforces
 - `402040537` — see solutions/codeforces
-- `402092554` — 1899C - Yarik and Array
-- `402095592` — 1850E - Cardboard for Pictures
-- `402122826` — 2293A - Sticky Key
-- `402135288` — 2293B - Divisibility and XOR
-- `402156643` — 2293C - Suitable Pairs
-- `402203551` — 1827A - Counting Orders
+- `402092554` — see solutions/codeforces
+- `402095592` — see solutions/codeforces
+- `402122826` — see solutions/codeforces
+- `402135288` — see solutions/codeforces
+- `402156643` — see solutions/codeforces
+- `402203551` — see solutions/codeforces
+- `402250938` — 1826B - Lunatic Never Content
+- `402326363` — 2297A - Insert a Number
+- `402342549` — 2297C - MEX and XOR
+- `402348251` — 2297D1 - Add and Protect (easy version)
