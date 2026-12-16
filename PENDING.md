@@ -289,7 +289,8 @@ upgraded automatically on the next run.
 - `402135288` — see solutions/codeforces
 - `402156643` — see solutions/codeforces
 - `402203551` — see solutions/codeforces
-- `402250938` — 1826B - Lunatic Never Content
-- `402326363` — 2297A - Insert a Number
-- `402342549` — 2297C - MEX and XOR
-- `402348251` — 2297D1 - Add and Protect (easy version)
+- `402250938` — see solutions/codeforces
+- `402326363` — see solutions/codeforces
+- `402342549` — see solutions/codeforces
+- `402348251` — see solutions/codeforces
+- `402499950` — 1821B - Sort the Subarray
