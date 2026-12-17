@@ -1,0 +1,4 @@
+# Solved 1807G2 - Subsequence Addition (Hard Version) (submission 402607304)
+# No local source found at sync time. Save your solution
+# into CF_LOCAL_SOLUTIONS_DIR and the next run will
+# replace this file automatically.

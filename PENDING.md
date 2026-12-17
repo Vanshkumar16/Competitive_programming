@@ -293,4 +293,5 @@ upgraded automatically on the next run.
 - `402326363` — see solutions/codeforces
 - `402342549` — see solutions/codeforces
 - `402348251` — see solutions/codeforces
-- `402499950` — 1821B - Sort the Subarray
+- `402499950` — see solutions/codeforces
+- `402607304` — 1807G2 - Subsequence Addition (Hard Version)
