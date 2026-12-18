@@ -295,4 +295,5 @@ upgraded automatically on the next run.
 - `402348251` — see solutions/codeforces
 - `402499950` — see solutions/codeforces
 - `402607304` — see solutions/codeforces
-- `402641238` — 1918B - Minimize Inversions
+- `402641238` — see solutions/codeforces
+- `402735365` — 1791G1 - Teleporters (Easy Version)
