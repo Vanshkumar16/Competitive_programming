@@ -294,4 +294,5 @@ upgraded automatically on the next run.
 - `402342549` — see solutions/codeforces
 - `402348251` — see solutions/codeforces
 - `402499950` — see solutions/codeforces
-- `402607304` — 1807G2 - Subsequence Addition (Hard Version)
+- `402607304` — see solutions/codeforces
+- `402641238` — 1918B - Minimize Inversions
