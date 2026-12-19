@@ -296,4 +296,5 @@ upgraded automatically on the next run.
 - `402499950` — see solutions/codeforces
 - `402607304` — see solutions/codeforces
 - `402641238` — see solutions/codeforces
-- `402735365` — 1791G1 - Teleporters (Easy Version)
+- `402735365` — see solutions/codeforces
+- `402854459` — 1618C - Paint the Array
