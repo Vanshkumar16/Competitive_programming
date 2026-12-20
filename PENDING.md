@@ -297,4 +297,6 @@ upgraded automatically on the next run.
 - `402607304` — see solutions/codeforces
 - `402641238` — see solutions/codeforces
 - `402735365` — see solutions/codeforces
-- `402854459` — 1618C - Paint the Array
+- `402854459` — see solutions/codeforces
+- `402976327` — 1656B - Subtract Operation
+- `402980721` — 2261B - What's the Capital of France?
