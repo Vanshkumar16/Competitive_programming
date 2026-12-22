@@ -298,5 +298,6 @@ upgraded automatically on the next run.
 - `402641238` — see solutions/codeforces
 - `402735365` — see solutions/codeforces
 - `402854459` — see solutions/codeforces
-- `402976327` — 1656B - Subtract Operation
-- `402980721` — 2261B - What's the Capital of France?
+- `402976327` — see solutions/codeforces
+- `402980721` — see solutions/codeforces
+- `403290526` — 2304A - Tired Knights
