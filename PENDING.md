@@ -300,4 +300,5 @@ upgraded automatically on the next run.
 - `402854459` — see solutions/codeforces
 - `402976327` — see solutions/codeforces
 - `402980721` — see solutions/codeforces
-- `403290526` — 2304A - Tired Knights
+- `403290526` — see solutions/codeforces
+- `403383647` — 2304C - Minimum Difference
