@@ -301,4 +301,8 @@ upgraded automatically on the next run.
 - `402976327` — see solutions/codeforces
 - `402980721` — see solutions/codeforces
 - `403290526` — see solutions/codeforces
-- `403383647` — 2304C - Minimum Difference
+- `403383647` — see solutions/codeforces
+- `403461052` — 2305A - Quiet-Hour Alarm
+- `403476435` — 2305C - Who Clapped?
+- `403486337` — 2305B - Stable Wall
+- `403505236` — 2305D - Separate Lily Pads
