@@ -30,3 +30,5 @@ Most recent runs at the bottom.
 - `2026-12-20 20:56:16 UTC` Run complete: 2 new, 0 upgraded (codeforces)
 - `2026-12-22 22:39:06 UTC` Run complete: 1 new, 0 upgraded (codeforces)
 - `2026-12-23 22:26:55 UTC` Run complete: 1 new, 0 upgraded (codeforces)
+- `2026-12-24 04:15:40 UTC` **Codeforces extraction FAILED**: `HTTPSConnectionPool(host='codeforces.com', port=443): Read timed out. (read timeout=30)`
+- `2026-12-24 04:15:40 UTC` Run complete: nothing new.
