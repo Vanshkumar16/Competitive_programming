@@ -306,5 +306,6 @@ upgraded automatically on the next run.
 - `403476435` — see solutions/codeforces
 - `403486337` — see solutions/codeforces
 - `403505236` — see solutions/codeforces
-- `403555839` — 1731B - Kill Demodogs
-- `403557658` — 1881D - Divide and Equalize
+- `403555839` — see solutions/codeforces
+- `403557658` — see solutions/codeforces
+- `403641096` — 797A - k-Factorization
