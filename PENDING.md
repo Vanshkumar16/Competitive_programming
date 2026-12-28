@@ -308,4 +308,9 @@ upgraded automatically on the next run.
 - `403505236` — see solutions/codeforces
 - `403555839` — see solutions/codeforces
 - `403557658` — see solutions/codeforces
-- `403641096` — 797A - k-Factorization
+- `403641096` — see solutions/codeforces
+- `403856506` — 1787B - Number Factorization
+- `403856889` — 1285C - Fadi and LCM
+- `403856946` — 1285C - Fadi and LCM
+- `403857817` — 1909B - Make Almost Equal With Mod
+- `403857872` — 1909B - Make Almost Equal With Mod
