@@ -314,7 +314,9 @@ upgraded automatically on the next run.
 - `403856946` — see solutions/codeforces
 - `403857817` — see solutions/codeforces
 - `403857872` — see solutions/codeforces
-- `404007285` — 2301A - Deletion Game
-- `404020960` — 2301B - Eating Contest
-- `404029216` — 2301C - Learning Bitwise Operations
-- `404051748` — 2301D - Blackboards
+- `404007285` — see solutions/codeforces
+- `404020960` — see solutions/codeforces
+- `404029216` — see solutions/codeforces
+- `404051748` — see solutions/codeforces
+- `404152901` — 1194A - Remove a Progression
+- `404166451` — 1819A - Constructive Problem
