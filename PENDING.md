@@ -318,5 +318,6 @@ upgraded automatically on the next run.
 - `404020960` — see solutions/codeforces
 - `404029216` — see solutions/codeforces
 - `404051748` — see solutions/codeforces
-- `404152901` — 1194A - Remove a Progression
-- `404166451` — 1819A - Constructive Problem
+- `404152901` — see solutions/codeforces
+- `404166451` — see solutions/codeforces
+- `404244824` — 1437B - Reverse Binary Strings
